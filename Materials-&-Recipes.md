@@ -6,10 +6,18 @@ _Sticky and viscous. Will definitely stick things together_
 
 * Throwable
 > Press the `throw` button to throw `item`
-> Impact
-- Slowing 
+
+> Breaks on Impact
+
+* Slowing 
 > Slows movement `30%` for `5` Seconds
+
+* Trap
+
 > Leaves a glue patch if impacts ground
+
+> Patch causes movement penalty while moving on it
+
 
 
 
